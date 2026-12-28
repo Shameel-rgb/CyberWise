@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberWise - Interactive Quiz</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    background: #050b18;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #00bfff;
+    font-family: 'Orbitron', sans-serif;
+    text-shadow: 0 0 12px #008cff;
+}
+
+.subtitle {
+    text-align: center;
+    color: #b8dfff;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.question {
+    background: #101e35;
+    border: 1px solid #008cff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 0 10px #003b70;
+}
+
+h3 {
+    color: #00bfff;
+}
+
+label {
+    display: block;
+    padding: 9px;
+    cursor: pointer;
+}
+
+select {
+    background: #07172c;
+    color: white;
+    border: 1px solid #008cff;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 8px;
+}
+
+button {
+    background: #008cff;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px 5px;
+}
+
+button:hover {
+    background: #00bfff;
+    box-shadow: 0 0 15px #00bfff;
+}
+
+.feedback {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+#result {
+    text-align: center;
+    font-size: 22px;
+    color: #00bfff;
+    margin: 25px;
+}
+
+.hidden {
+    display: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>CYBERWISE QUIZ ARENA</h1>
+<p class="subtitle">Think Smart. Answer Fast. Become CyberWise!</p>
+
+<div class="container">
+
+<!-- QUESTION 1 -->
+<div class="question" id="q1">
+<h3>1. Which is the strongest password?</h3>
+<label><input type="radio" name="q1" value="a"> password123</label>
+<label><input type="radio" name="q1" value="b"> 12345678</label>
+<label><input type="radio" name="q1" value="c"> T7@blue!Moon92</label>
+<label><input type="radio" name="q1" value="d"> myname123</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 2 -->
+<div class="question" id="q2">
+<h3>2. What should you do if you receive a suspicious link?</h3>
+<label><input type="radio" name="q2" value="a"> Click it immediately</label>
+<label><input type="radio" name="q2" value="b"> Forward it to everyone</label>
+<label><input type="radio" name="q2" value="c"> Ignore it and report it</label>
+<label><input type="radio" name="q2" value="d"> Enter your password</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 3 -->
+<div class="question" id="q3">
+<h3>3. What does antivirus software help protect against?</h3>
+<label><input type="radio" name="q3" value="a"> Computer viruses and malware</label>
+<label><input type="radio" name="q3" value="b"> Low battery</label>
+<label><input type="radio" name="q3" value="c"> Slow typing</label>
+<label><input type="radio" name="q3" value="d"> Screen brightness</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 4 -->
+<div class="question" id="q4">
+<h3>4. What is phishing?</h3>
+<label><input type="radio" name="q4" value="a"> A computer game</label>
+<label><input type="radio" name="q4" value="b"> A trick used to steal personal information</label>
+<label><input type="radio" name="q4" value="c"> A way to improve Wi-Fi</label>
+<label><input type="radio" name="q4" value="d"> A type of keyboard</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 5 -->
+<div class="question" id="q5">
+<h3>5. What is two-factor authentication?</h3>
+<label><input type="radio" name="q5" value="a"> Using two usernames</label>
+<label><input type="radio" name="q5" value="b"> Having two devices</label>
+<label><input type="radio" name="q5" value="c"> An extra step to verify your identity</label>
+<label><input type="radio" name="q5" value="d"> Changing your screen colour</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 6 -->
+<div class="question" id="q6">
+<h3>6. True or False: You should share your password with online strangers.</h3>
+<label><input type="radio" name="q6" value="true"> True</label>
+<label><input type="radio" name="q6" value="false"> False</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 7 -->
+<div class="question" id="q7">
+<h3>7. True or False: Software updates can fix security problems.</h3>
+<label><input type="radio" name="q7" value="true"> True</label>
+<label><input type="radio" name="q7" value="false"> False</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 8 -->
+<div class="question" id="q8">
+<h3>8. True or False: Anything posted online may be saved or shared by others.</h3>
+<label><input type="radio" name="q8" value="true"> True</label>
+<label><input type="radio" name="q8" value="false"> False</label>
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 9 -->
+<div class="question" id="q9">
+<h3>9. MATCH THE FOLLOWING</h3>
+<p>Match each cybersecurity term with its correct meaning.</p>
+
+<p>Password</p>
+<select id="m1">
+<option value="">Choose a meaning</option>
+<option value="a">A secret code used to access an account</option>
+<option value="b">A fake message that tries to steal information</option>
+<option value="c">A program that helps detect harmful software</option>
+</select>
+
+<p>Phishing</p>
+<select id="m2">
+<option value="">Choose a meaning</option>
+<option value="a">A secret code used to access an account</option>
+<option value="b">A fake message that tries to steal information</option>
+<option value="c">A program that helps detect harmful software</option>
+</select>
+
+<p>Antivirus</p>
+<select id="m3">
+<option value="">Choose a meaning</option>
+<option value="a">A secret code used to access an account</option>
+<option value="b">A fake message that tries to steal information</option>
+<option value="c">A program that helps detect harmful software</option>
+</select>
+
+<p class="feedback"></p>
+</div>
+
+<!-- QUESTION 10 -->
+<div class="question" id="q10">
+<h3>10. MATCH THE FOLLOWING</h3>
+<p>Match each action with the correct safety practice.</p>
+
+<p>Unknown email asking for your password</p>
+<select id="m4">
+<option value="">Choose an action</option>
+<option value="a">Do not share your password</option>
+<option value="b">Report or ignore the suspicious email</option>
+<option value="c">Install updates</option>
+</select>
+
+<p>New security update available</p>
+<select id="m5">
+<option value="">Choose an action</option>
+<option value="a">Do not share your password</option>
+<option value="b">Report or ignore the suspicious email</option>
+<option value="c">Install updates</option>
+</select>
+
+<p>Someone online asks for your login details</p>
+<select id="m6">
+<option value="">Choose an action</option>
+<option value="a">Do not share your password</option>
+<option value="b">Report or ignore the suspicious email</option>
+<option value="c">Install updates</option>
+</select>
+
+<p class="feedback"></p>
+</div>
+
+<div style="text-align:center">
+<button onclick="submitQuiz()">SUBMIT QUIZ</button>
+<button onclick="location.reload()">TRY AGAIN</button>
+<button onclick="window.location.href='tips.html'">SAFETY TIPS</button>
+<button onclick="window.location.href='Untitled-1.html'">BACK TO HOME</button>
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function submitQuiz() {
+
+let score = 0;
+
+const answers = {
+q1: ["c", "A strong password uses a mix of characters and is difficult to guess."],
+q2: ["c", "Suspicious links may lead to scams or unsafe websites."],
+q3: ["a", "Antivirus software helps detect and protect against harmful software."],
+q4: ["b", "Phishing tricks people into revealing private information."],
+q5: ["c", "Two-factor authentication adds another identity-checking step."],
+q6: ["false", "Never share passwords with strangers online."],
+q7: ["true", "Updates often fix security weaknesses."],
+q8: ["true", "Online posts can be copied, saved or shared."]
+};
+
+for (let i = 1; i <= 8; i++) {
+
+let selected = document.querySelector(
+'input[name="q' + i + '"]:checked'
+);
+
+let feedback = document.querySelector("#q" + i + " .feedback");
+
+if (!selected) {
+feedback.innerHTML = "⚠️ Please answer this question.";
+feedback.style.color = "orange";
+} else if (selected.value === answers["q" + i][0]) {
+score++;
+feedback.innerHTML = "✅ Correct! " + answers["q" + i][1];
+feedback.style.color = "#00ff99";
+} else {
+feedback.innerHTML = "❌ Not quite. " + answers["q" + i][1];
+feedback.style.color = "#ff7777";
+}
+
+}
+
+let match1 = ["m1", "m2", "m3"];
+let correct1 = ["a", "b", "c"];
+let match2 = ["m4", "m5", "m6"];
+let correct2 = ["b", "c", "a"];
+
+let all1 = match1.every((id, i) =>
+document.getElementById(id).value === correct1[i]
+);
+
+let all2 = match2.every((id, i) =>
+document.getElementById(id).value === correct2[i]
+);
+
+let feedback9 = document.querySelector("#q9 .feedback");
+let feedback10 = document.querySelector("#q10 .feedback");
+
+if (match1.some(id => !document.getElementById(id).value)) {
+feedback9.innerHTML = "⚠️ Complete all three matches.";
+feedback9.style.color = "orange";
+} else if (all1) {
+score++;
+feedback9.innerHTML = "✅ Perfect matching!";
+feedback9.style.color = "#00ff99";
+} else {
+feedback9.innerHTML = "❌ Some matches are incorrect. Password protects an account, phishing is a scam, and antivirus protects against malware.";
+feedback9.style.color = "#ff7777";
+}
+
+if (match2.some(id => !document.getElementById(id).value)) {
+feedback10.innerHTML = "⚠️ Complete all three matches.";
+feedback10.style.color = "orange";
+} else if (all2) {
+score++;
+feedback10.innerHTML = "✅ Excellent matching!";
+feedback10.style.color = "#00ff99";
+} else {
+feedback10.innerHTML = "❌ Check the matches: report suspicious emails, install updates, and never share login details.";
+feedback10.style.color = "#ff7777";
+}
+
+let level = "";
+
+if (score <= 3) {
+level = "Cyber Beginner 🌱";
+} else if (score <= 6) {
+level = "Cyber Learner 🚀";
+} else if (score <= 8) {
+level = "Cyber Expert ⚡";
+} else {
+level = "Cyber Champion 🏆";
+}
+
+document.getElementById("result").innerHTML =
+"YOUR SCORE: " + score + "/10" +
+"<br><br>YOUR LEVEL: " + level;
+
+document.querySelectorAll("input, select").forEach(element => {
+element.disabled = true;
+});
+
+}
+
+</script>
+
+</body>
+</html>
